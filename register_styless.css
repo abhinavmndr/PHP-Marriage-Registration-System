@@ -1,0 +1,92 @@
+@import url("https://fonts.googleapis.com/css2?family=Titillium+Web:wght@300;400;600&display=swap");
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Titillium Web", sans-serif;
+  background-color: rgba(0, 0, 0, 0.2);
+  color: #333333;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+h2 {
+  text-align: center;
+  font: 1em;
+  margin-bottom: 10px;
+}
+form {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+input[type="submit"] {
+  background: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background: #0056b3;
+}
+
+#error_message {
+  color: red;
+  font-size: 1rem;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.goto {
+  margin-top: 10px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.home {
+  text-align: center;
+  display: block;
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  color: white; /* Blue link text */
+  text-decoration: none;
+  background: #007bff;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.home:hover {
+  background: #0056b3;
+}

@@ -1,0 +1,31 @@
+/* Import Titillium Web font */
+@import url("https://fonts.googleapis.com/css2?family=Titillium+Web:wght@300;400;600&display=swap");
+
+/* General Styling */
+body {
+  font-family: "Titillium Web", sans-serif;
+  margin: 0;
+  padding: 0;
+  font-size: 1.5rem;
+  background-color: #ffffff; /* White background */
+  color: #333333; /* Dark text for readability */
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+a {
+  transform: translate(-190px, 50px);
+  text-align: center;
+  margin-top: 20px;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  padding: 5px 8px;
+  background: #007bff;
+}
+
+a:hover {
+  background: #0056b3;
+}
