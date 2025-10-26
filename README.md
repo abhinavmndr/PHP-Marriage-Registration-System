@@ -37,7 +37,7 @@ Follow these steps to set up and run the project on your local machine.
 * Download ZIP from GitHub or clone the repo:
 
   ```bash
-  git clone https://github.com/YOUR_USERNAME/marriage-registration.git
+  git clone https://github.com/abhinavmndr/PHP-Marriage-Registration-System.git
   ```
 * Move the project folder into your XAMPP `htdocs` directory:
 
